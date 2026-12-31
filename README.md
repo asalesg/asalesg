@@ -45,7 +45,8 @@ Tem bem mais no **[lado B do site](https://asalesg.vercel.app/alem-do-codigo)**.
 ### GitHub
 
 <p align="center">
-  <img height="160" alt="Estatísticas do GitHub" src="./profile/stats.svg">
+  <!-- Para voltar a exibir o card de stats, descomente a linha abaixo -->
+  <!-- <img height="160" alt="Estatísticas do GitHub" src="./profile/stats.svg"> -->
   <img height="160" alt="Linguagens mais usadas" src="./profile/top-langs.svg">
 </p>
 
