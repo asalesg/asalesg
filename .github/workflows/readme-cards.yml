@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=midnight-purple&disable_animations=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&theme=midnight-purple&disable_animations=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true" # em caso de erro, mantém o último card bom
